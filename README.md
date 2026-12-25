@@ -25,4 +25,9 @@
 - 释义、例句和语法讲解由 AI 撰写和审校，没有经过母语者审阅；发音是合成语音。发现错误欢迎提 [issue](https://github.com/amemiya02/anki-spanish-deck/issues)。
 - 等级参考《塞万提斯学院大纲》和 [ELELex](https://cental.uclouvain.be/cefrlex/elelex/)（CC BY-NC-SA 4.0），词形变化取自 [Wiktionary](https://www.wiktionary.org/)（CC BY-SA）。
 - 图片来自 [Word Atlas](https://github.com/designfuchen/word-atlas)（CC BY 4.0）、[ARASAAC](https://arasaac.org)（作者 Sergio Palao，归属 Gobierno de Aragón，CC BY-NC-SA 4.0）和维基共享资源（逐张署名见 [image_credits.csv](image_credits.csv)）。
-- 可以自用和免费分享，请保留署名；**不可商用**。
+
+## License
+
+本卡组的原创内容（释义、例句、语法讲解和卡片模板）采用 [CC BY-NC 4.0](LICENSE) 协议：可以使用、修改和分享，需注明出处 `https://github.com/amemiya02/anki-spanish-deck` 并说明是否修改过，不得用于商业目的。
+
+以上协议**不包括第三方素材**：图片、词形变化和等级参考数据仍按上面列出的各自授权使用。
